@@ -108,15 +108,16 @@ await binpx('jest', ['--coverage'], {
 |--------|------|---------|-------------|
 | `cwd` | `string` | `process.cwd()` | Working directory |
 | `allowFallback` | `boolean` | `true` | Fallback to system command if not found locally |
-| `collectOutput` | `boolean` | `false` | Collect stdout/stderr (returns `{stdout, stderr, code}`) |
+| `collectOutput` | `boolean` | `true` | Collect stdout/stderr (returns `{stdout, stderr, code}`) |
 | `raw` | `boolean` | `false` | Return `ChildProcess` directly for real-time handling |
+| `isShell` | `boolean` | `true` | Whether to use shell for execution (On Windows environment, `false` may cause command failure) |
 | Others | `any` | / | Passed through to `spawn` options |
 
 ### Return Values
 
 | Mode | Return Type | Description |
 |------|-------------|-------------|
-| Default | `Promise<void>` | Resolves when command completes |
+| Default | `Promise<{code}>` | Resolves when command completes |
 | `collectOutput: true` | `Promise<{stdout, stderr, code}>` | Returns captured output |
 | `raw: true` | `ChildProcess` | Returns spawn object directly |
 

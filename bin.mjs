@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import binpx from './index.mjs'
+import { version } from './package.json'
 
 const args = process.argv.slice(2)
 const commandName = args[0]
@@ -20,7 +21,7 @@ Examples:
 }
 
 if (commandName === '--version' || commandName === '-v') {
-    console.log('binpx v0.0.1')
+    console.log(`binpx v${version}`)
     process.exit(0)
 }
 

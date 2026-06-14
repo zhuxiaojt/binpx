@@ -108,15 +108,16 @@ await binpx('jest', ['--coverage'], {
 |------|------|--------|------|
 | `cwd` | `string` | `process.cwd()` | 工作目录 |
 | `allowFallback` | `boolean` | `true` | 本地未找到时是否降级到系统命令 |
-| `collectOutput` | `boolean` | `false` | 是否收集输出（开启后返回 `{stdout, stderr, code}`） |
+| `collectOutput` | `boolean` | `true` | 是否收集输出（开启后返回 `{stdout, stderr, code}`） |
 | `raw` | `boolean` | `false` | 是否直接返回 `ChildProcess` 对象（用于实时处理） |
+| `isShell` | `boolean` | `true` | 是否使用 shell 执行（Windows 下使用 `false` 会导致命令失效） |
 | 其它 | `any` | / | 将会透传至 `spawn` 的 `options` |
 
 ### 返回值
 
 | 模式 | 返回类型 | 说明 |
 |------|----------|------|
-| 默认模式 | `Promise<void>` | 命令完成后 resolve |
+| 默认模式 | `Promise<{code}>` | 命令完成后 resolve |
 | `collectOutput: true` | `Promise<{stdout, stderr, code}>` | 返回捕获的输出内容 |
 | `raw: true` | `ChildProcess` | 直接返回 spawn 对象 |
 

@@ -35,7 +35,7 @@ async function spawnProcess(commandName, binPath, argv, processOptions, collectO
         } else {
             proc.on('close', (code) => {
                 if (code === 0) {
-                    resolve()
+                    resolve({ code })
                 } else {
                     reject(new Error(`command ${commandName} exit with code ${code}`))
                 }
