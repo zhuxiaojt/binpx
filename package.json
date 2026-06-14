@@ -1,0 +1,30 @@
+{
+  "name": "binpx",
+  "version": "0.0.1",
+  "description": "Run locally installed npm binaries",
+  "license": "MIT",
+  "author": "zhuxiaojt",
+  "type": "module",
+  "main": "index.cjs",
+  "module": "index.mjs",
+  "bin": {
+    "binpx": "bin.mjs"
+  },
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "keywords": [
+    "bin",
+    "local",
+    "npm",
+    "pnpm",
+    "yarn",
+    "runner",
+    "executable",
+    "cli",
+    "npx"
+  ]
+}
