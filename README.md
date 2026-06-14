@@ -1,5 +1,7 @@
 # binpx
 
+Language: English(now) | [简体中文](https://github.com/zhuxiaojt/binpx/blob/master/README-CN.md)
+
 Run locally installed npm binaries - a lightweight alternative to npx
 
 ## Features
@@ -10,6 +12,7 @@ Run locally installed npm binaries - a lightweight alternative to npx
 - **Cross-platform** - Works on Windows, Linux, and macOS
 - **Multi-package manager** - Supports npm, pnpm, yarn, and more
 - **Flexible API** - Promise-based with raw mode option
+- **Fast** - Up to 8x faster than npx
 
 ## Install
 

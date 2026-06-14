@@ -1,12 +1,16 @@
 {
   "name": "binpx",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Run locally installed npm binaries",
   "license": "MIT",
   "author": "zhuxiaojt",
   "type": "module",
   "main": "index.cjs",
   "module": "index.mjs",
+  "repository": "https://github.com/zhuxiaojt/binpx",
+  "bugs": {
+    "url": "https://github.com/zhuxiaojt/binpx/issues"
+  },
   "bin": {
     "binpx": "bin.mjs"
   },

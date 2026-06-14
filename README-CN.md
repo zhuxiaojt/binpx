@@ -1,5 +1,7 @@
 # binpx
 
+语言: [English](https://github.com/zhuxiaojt/binpx/blob/master/README.md) | 简体中文(当前)
+
 运行本地安装的 npm 命令 - 一个轻量级的 npx 替代品
 
 ## 特性
@@ -10,6 +12,7 @@
 - **跨平台** - 支持 Windows、Linux 和 macOS
 - **多种包管理器** - 支持 npm、pnpm 和 yarn 等等
 - **灵活的 API** - 支持 Promise 和原始模式
+- **速度快** - 比 npx 快约 8 倍
 
 ## 安装
 
